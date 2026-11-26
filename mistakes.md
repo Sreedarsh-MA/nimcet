@@ -1,7 +1,7 @@
 # NIMCET mistake log
 
 One entry per mistake, newest at the top. Append only — never rewrite old entries.
-Format is fixed so an agent can read the file and generate variants later.
+Format is fixed so the same mistake can be re-solved as a fresh variant later.
 
 ## 2026-11-09 — Calculus / chain rule (worked example)
 - Q: d/dx (3x² + 1)⁵
